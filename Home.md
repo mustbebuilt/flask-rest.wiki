@@ -34,6 +34,8 @@ HTML forms allow users to submit input to a server. The `method` attribute of a 
   <input type="submit">
 </form>
 ```
+> [!Note]
+> The `name` attribute is important here as this is the label used in a name:value pair.  For example, if we enter `chips` in the above the name:value pair is `food:chips`.
 
 * **GET**: Sends data as URL query parameters (`?food=pizza`).
 * **POST**: Sends data in the HTTP request body.
