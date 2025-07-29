@@ -71,11 +71,15 @@ def submit_get():
 
 **Dynamic GET Example (URL path parameter):**
 
+Query strings with the use of `?` can be replaced with cleaner route parameters.  The following uses `<food>`  passed in the URL and is retrieved with a GET request.
+
 ```python
 @app.route('/choice/<food>')
 def result(food):
     return render_template('result_get.html', food=food)
 ```
+
+For example `localhost/choice/chips` provides a value of `chips`.
 
 ---
 
